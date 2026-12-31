@@ -1,0 +1,365 @@
+[
+ {
+  "id": "00a",
+  "start": 0,
+  "end": 3.5,
+  "seconds": 3.5,
+  "prompt": "At night a bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak stands by a campfire reciting poetry to seated Arab men, goat hair tents and stars behind, slow push in. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text."
+ },
+ {
+  "id": "00b",
+  "start": 3.5,
+  "end": 7.0,
+  "seconds": 3.5,
+  "prompt": "Close shot of a bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak speaking beside a campfire, sparks rising, starry night. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text."
+ },
+ {
+  "id": "01a",
+  "start": 7.0,
+  "end": 10.55,
+  "seconds": 3.55,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak stands watching a caravan leave across desert dunes at sunset, his cloak moving in the wind, slow push in. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "أَلاَ صَرَمَتْ حَبَائِلَنَا جَنُوبُ",
+  "meaning": "هجرتنا جنوب؛ صعدنا نحن، ومال بها وادي قضيب"
+ },
+ {
+  "id": "01b",
+  "start": 10.55,
+  "end": 14.31,
+  "seconds": 3.76,
+  "prompt": "A camel carrying a red covered howdah walks away with a small caravan along a desert valley at sunset, legs walking naturally, side tracking shot. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "فَفَرَّعْنَا ومالَ بها قَضيبُ",
+  "meaning": "هجرتنا جنوب؛ صعدنا نحن، ومال بها وادي قضيب"
+ },
+ {
+  "id": "02a",
+  "start": 14.31,
+  "end": 17.49,
+  "seconds": 3.17,
+  "prompt": "An Arab woman in a flowing deep red headscarf and long dark brown dress, fully modest walks slowly across a rocky plain at dawn, veil blowing in the wind, sun rising behind mountains. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "ولم أَرَ مِثْلَ بِنْتِ أَبي وَفاءٍ",
+  "meaning": "لم أرَ مثلها صباح براق ثجر، ولستُ آثماً في قولي"
+ },
+ {
+  "id": "02b",
+  "start": 17.49,
+  "end": 21.21,
+  "seconds": 3.73,
+  "prompt": "Low angle of an Arab woman in a flowing deep red headscarf and long dark brown dress, fully modest standing against the glowing sunrise, wind moving the red cloth, slow orbit. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "غَدَاةَ بِرَاقِ ثَجْرَ وَلا أَحُوبُ",
+  "meaning": "لم أرَ مثلها صباح براق ثجر، ولستُ آثماً في قولي"
+ },
+ {
+  "id": "03a",
+  "start": 21.21,
+  "end": 24.56,
+  "seconds": 3.34,
+  "prompt": "An Arab woman in a flowing deep red headscarf and long dark brown dress, fully modest stands on a high rocky ridge, wind in her red veil, vast mountains behind her, aerial slow approach. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "ولم أَرَ مِثْلَها بِأُنَيْفِ فَرْعٍ",
+  "meaning": "ولا مثلها عند أنيف فرع، وعليّ نذرُ ناقةٍ إن كذبت"
+ },
+ {
+  "id": "03b",
+  "start": 24.56,
+  "end": 28.54,
+  "seconds": 3.98,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak raises his hand in an oath beside a standing light brown camel in a rocky valley, camel turns its head. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "عَليَّ إِذاً مُذَرَّعَةٌ خَضِيبُ",
+  "meaning": "ولا مثلها عند أنيف فرع، وعليّ نذرُ ناقةٍ إن كذبت"
+ },
+ {
+  "id": "04a",
+  "start": 28.54,
+  "end": 31.84,
+  "seconds": 3.3,
+  "prompt": "An Arab woman in a flowing deep red headscarf and long dark brown dress, fully modest walks between black volcanic rocks at purple dusk, red veil flowing. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "ولم أَرَ مِثْلَها بِوِحَافِ لُبْنٍ",
+  "meaning": "ولا مثلها في وحاف لُبن، يزيد حُسنَها كرمٌ وطيب"
+ },
+ {
+  "id": "04b",
+  "start": 31.84,
+  "end": 35.72,
+  "seconds": 3.88,
+  "prompt": "Close shot from behind of an Arab woman in a flowing deep red headscarf and long dark brown dress, fully modest turning slightly, warm light on her veil, perfume smoke drifting around her, elegant. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "يَشُبُّ قَسَامَها كَرَمٌ وطِيبُ",
+  "meaning": "ولا مثلها في وحاف لُبن، يزيد حُسنَها كرمٌ وطيب"
+ },
+ {
+  "id": "05a",
+  "start": 35.72,
+  "end": 39.27,
+  "seconds": 3.55,
+  "prompt": "An Arab woman in a flowing deep red headscarf and long dark brown dress, fully modest and two other modestly dressed Arab women talk and laugh near black goat hair tents at golden hour. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "عَلَى ما أَنَّها هَزِئَتْ وقالتْ:",
+  "meaning": "ومع ذلك سخرت وقالت: أبهِ جنون؟"
+ },
+ {
+  "id": "05b",
+  "start": 39.27,
+  "end": 45.25,
+  "seconds": 5.98,
+  "prompt": "An Arab woman in a flowing deep red headscarf and long dark brown dress, fully modest gestures mockingly with her hand toward a distant man, then turns away, desert camp at golden hour. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "هَنُونَ، أَجُنَّ؟ مَنْشَأُ ذَا قَرِيبُ",
+  "meaning": "ومع ذلك سخرت وقالت: أبهِ جنون؟"
+ },
+ {
+  "id": "06a",
+  "start": 45.25,
+  "end": 48.4,
+  "seconds": 3.15,
+  "prompt": "Three older bearded Arab men in turbans and cloaks sit together talking on a rocky hill at sunset. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "فإِنْ أَكْبَرْ فإِنِّي في لِدَاتِي",
+  "meaning": "إن كبرتُ فأقراني كبروا معي، وشبابُ جنوب جديد"
+ },
+ {
+  "id": "06b",
+  "start": 48.4,
+  "end": 52.24,
+  "seconds": 3.84,
+  "prompt": "An Arab woman in a flowing deep red headscarf and long dark brown dress, fully modest walks away into bright golden sunlight across the desert, seen from behind. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "وعَصْرُ جَنُوبَ مُقْتَبَلٌ قَشِيبُ",
+  "meaning": "إن كبرتُ فأقراني كبروا معي، وشبابُ جنوب جديد"
+ },
+ {
+  "id": "07a",
+  "start": 52.24,
+  "end": 55.6,
+  "seconds": 3.36,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak slowly draws a curved polished Arabian sword from its scabbard, light glides along the blade, close up. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "وإِنْ أَكْبَرْ فَلاَ بِأَطِيرِ إِصْرٍ",
+  "meaning": "وإن كبرتُ، فقَسَماً لا يفارق السيفُ عاتقي"
+ },
+ {
+  "id": "07b",
+  "start": 55.6,
+  "end": 59.45,
+  "seconds": 3.86,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak rests the sword on his shoulder and walks forward through blowing dust at dusk, determined. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "يُفارِقُ عاتِقِي ذَكَرٌ خَشِيبُ",
+  "meaning": "وإن كبرتُ، فقَسَماً لا يفارق السيفُ عاتقي"
+ },
+ {
+  "id": "08a",
+  "start": 59.45,
+  "end": 62.95,
+  "seconds": 3.49,
+  "prompt": "Close portrait of a stern bearded Arab warrior in a dark maroon turban and charcoal cloak lifting his chin proudly, wind and dust, orange sky, slow push in. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "وسَامِي النَّاظِرَيْنِ غَذِيِّ كُثْرٍ",
+  "meaning": "ورُبّ شامخ النظرة، ربيبِ ثروةٍ وعددٍ يُهاب"
+ },
+ {
+  "id": "08b",
+  "start": 62.95,
+  "end": 66.8,
+  "seconds": 3.86,
+  "prompt": "A large army of Arab warriors in cloaks and turbans holding tall spears marches across a dusty plain at sunset. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "ونابِتِ ثَرْوَةٍ كَثُرُوا فَهِيبُوا",
+  "meaning": "ورُبّ شامخ النظرة، ربيبِ ثروةٍ وعددٍ يُهاب"
+ },
+ {
+  "id": "09a",
+  "start": 66.8,
+  "end": 70.53,
+  "seconds": 3.72,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak gallops on a bay Arabian horse toward a line of warriors, dust flying, side tracking shot. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "نَقَمْتُ الوِتْرَ منهُ فلمْ أُعَتِّمْ",
+  "meaning": "أخذتُ ثأري منه ولم أُبطئ"
+ },
+ {
+  "id": "09b",
+  "start": 70.53,
+  "end": 74.24,
+  "seconds": 3.71,
+  "prompt": "Two Arab warriors duel with curved swords, silhouettes against a huge setting sun, sparks as blades clash. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "إِذا مُسِحَتْ بِمَغْيَظَةٍ جُنُوبُ",
+  "meaning": "أخذتُ ثأري منه ولم أُبطئ"
+ },
+ {
+  "id": "10a",
+  "start": 74.24,
+  "end": 77.53,
+  "seconds": 3.3,
+  "prompt": "Close portrait of a stern bearded Arab warrior in a dark maroon turban and charcoal cloak clenching his jaw in silent anger, firelight flickering on his face, dark background. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "ولَوْلا ما أُجَرِّعُهُ عِيَاناً",
+  "meaning": "ولولا ما أُجرّعه من الغيظ لبانت في وجهه ندوبي"
+ },
+ {
+  "id": "10b",
+  "start": 77.53,
+  "end": 81.11,
+  "seconds": 3.58,
+  "prompt": "Extreme close up of a stern bearded Arab warrior in a dark maroon turban and charcoal cloak with old healed scars on his cheek, he lowers his eyes, firelight. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "لَلاَحَ بوجهِهِ مِنِّي نُدُوبُ",
+  "meaning": "ولولا ما أُجرّعه من الغيظ لبانت في وجهه ندوبي"
+ },
+ {
+  "id": "11a",
+  "start": 81.11,
+  "end": 84.38,
+  "seconds": 3.27,
+  "prompt": "Close side portrait of a bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak with a black beard looking at the horizon, clouds moving fast behind him. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "فإِنْ تَشِبِ القُرُونُ فذاكَ عَصْرٌ",
+  "meaning": "إن شابت الرؤوس فذاك الزمن، والصغار مصيرهم المشيب"
+ },
+ {
+  "id": "11b",
+  "start": 84.38,
+  "end": 88.28,
+  "seconds": 3.9,
+  "prompt": "Close side portrait of an elderly Arab man with a white beard, white turban and dark brown cloak looking at the horizon at dusk, a young boy stands beside him. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "وعاقِبَةُ الأَصَاغِرِ أَنْ يَشِيبُوا",
+  "meaning": "إن شابت الرؤوس فذاك الزمن، والصغار مصيرهم المشيب"
+ },
+ {
+  "id": "12a",
+  "start": 88.28,
+  "end": 91.58,
+  "seconds": 3.3,
+  "prompt": "White summer clouds drift quickly over a green desert meadow after rain, shadows moving across the grass. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "كأَنَّ بَنَاتِ مَخْرٍ رَائِحَاتٍ",
+  "meaning": "كأن سحائب الصيف الرائحة جنوب وغصنُها الغضّ"
+ },
+ {
+  "id": "12b",
+  "start": 91.58,
+  "end": 95.26,
+  "seconds": 3.67,
+  "prompt": "An Arab woman in a flowing deep red headscarf and long dark brown dress, fully modest stands beside a tree with a fresh green branch swaying in the breeze, green meadow. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "جَنُوبُ وغُصْنُها الغَضُّ الرَّطِيبُ",
+  "meaning": "كأن سحائب الصيف الرائحة جنوب وغصنُها الغضّ"
+ },
+ {
+  "id": "13a",
+  "start": 95.26,
+  "end": 98.66,
+  "seconds": 3.41,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak rides a fast light brown camel along a pale winding desert track, dust behind, tracking shot. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "وناجِيَةٍ بَعَثْتُ على سَبِيلٍ",
+  "meaning": "ورُبّ ناقةٍ سريعة سيّرتُها على طريقٍ أبيض كشقق الكتان"
+ },
+ {
+  "id": "13b",
+  "start": 98.66,
+  "end": 102.2,
+  "seconds": 3.54,
+  "prompt": "Aerial shot following a camel rider on a long white winding path through the desert. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "كأَنَّ بَيَاضَ مَنْجَرِهِ سُبُوبُ",
+  "meaning": "ورُبّ ناقةٍ سريعة سيّرتُها على طريقٍ أبيض كشقق الكتان"
+ },
+ {
+  "id": "14a",
+  "start": 102.2,
+  "end": 105.73,
+  "seconds": 3.53,
+  "prompt": "Tired camels slow down and fall behind in the desert at sunset, dust and heat haze. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "إِذا وَنَتِ المَطِيُّ ذَكَتْ وَخُودٌ",
+  "meaning": "إذا تعبت المطايا اتّقدت هي وأسرعت"
+ },
+ {
+  "id": "14b",
+  "start": 105.73,
+  "end": 110.15,
+  "seconds": 4.42,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak rides a strong camel running fast ahead of the others at sunset, powerful natural gait, side tracking shot. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "مُوَاشِكَةٌ، علَى البَلْوَى، نَعُوبُ",
+  "meaning": "إذا تعبت المطايا اتّقدت هي وأسرعت"
+ },
+ {
+  "id": "15a",
+  "start": 110.15,
+  "end": 113.56,
+  "seconds": 3.4,
+  "prompt": "A sleek short haired bay Arabian horse stands on a rocky hill at sunset, muscles shining, tail moving. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "وأَجْرَدَ كالهِرَاوَةِ صاعِدِيٍّ",
+  "meaning": "وفرسٍ قصير الشعر، صلبٍ كالعصا، أملس الظهر"
+ },
+ {
+  "id": "15b",
+  "start": 113.56,
+  "end": 117.19,
+  "seconds": 3.64,
+  "prompt": "The bay Arabian horse runs free across the desert, close side tracking shot, muscles and mane in motion. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "يَزِينُ فَقَارَهُ مَتْنٌ لَحِيبُ",
+  "meaning": "وفرسٍ قصير الشعر، صلبٍ كالعصا، أملس الظهر"
+ },
+ {
+  "id": "16a",
+  "start": 117.19,
+  "end": 120.59,
+  "seconds": 3.4,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak gallops on a bay Arabian horse holding a long spear, chasing white Arabian oryx through a green meadow. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "دَرَأْتُ على أَوَابِدَ ناجِيَاتٍ",
+  "meaning": "دفعتُه على وحوشٍ نافرة، في رياضٍ تحفّها الحجارة والحِرار"
+ },
+ {
+  "id": "16b",
+  "start": 120.59,
+  "end": 124.23,
+  "seconds": 3.64,
+  "prompt": "A herd of white Arabian oryx with long straight horns runs through a green meadow scattered with black volcanic rocks. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "يَحُفُّ رِياضَها قَضَفٌ ولُوبُ",
+  "meaning": "دفعتُه على وحوشٍ نافرة، في رياضٍ تحفّها الحجارة والحِرار"
+ },
+ {
+  "id": "17a",
+  "start": 124.23,
+  "end": 127.61,
+  "seconds": 3.38,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak plants a long wooden spear upright in the ground at dusk, breathing heavily, his horse behind him. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "فغَادَرْتُ القَناةَ كأَنَّ فيها",
+  "meaning": "فتركتُ الرمح كأنّ عليه عبيراً بلّ كعوبه"
+ },
+ {
+  "id": "17b",
+  "start": 127.61,
+  "end": 131.2,
+  "seconds": 3.59,
+  "prompt": "Close up of a wooden spear shaft and steel spearhead stained with saffron coloured perfume, golden light, shallow focus. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "عَبِيراً بَلَّهُ منها الكُعُوبُ",
+  "meaning": "فتركتُ الرمح كأنّ عليه عبيراً بلّ كعوبه"
+ },
+ {
+  "id": "18a",
+  "start": 131.2,
+  "end": 134.82,
+  "seconds": 3.62,
+  "prompt": "At night a bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak hands a leather pouch to an older man beside a campfire near goat hair tents, warm handshake. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "وذِي رَحِمٍ حَبَوْتُ وذِي دَلاَلٍ",
+  "meaning": "ووصلتُ القريب والصاحب حين خذل الأصحاب"
+ },
+ {
+  "id": "18b",
+  "start": 134.82,
+  "end": 138.54,
+  "seconds": 3.72,
+  "prompt": "Arab men sit around a campfire at night sharing food and coffee, sparks rising, stars above. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "مِنَ الأَصحابِ إِذْ خَدَعَ الصُّحُوبُ",
+  "meaning": "ووصلتُ القريب والصاحب حين خذل الأصحاب"
+ },
+ {
+  "id": "19a",
+  "start": 138.54,
+  "end": 142.03,
+  "seconds": 3.49,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak walks steadily across cracked dry ground in a drought, dust storm, dead tree nearby. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "أَلاَ لَمْ يَرْثِ في اللَّزْباتِ ذَرْعِي",
+  "meaning": "لم يُضعفني هلاكُ المال ولا عامُ الجدب"
+ },
+ {
+  "id": "19b",
+  "start": 142.03,
+  "end": 145.73,
+  "seconds": 3.71,
+  "prompt": "A bearded Arab man in his forties wearing a white turban, cream robe and dark brown wool cloak stands firm holding a spear on cracked earth, wind pulling his cloak, sun behind dust, slow push in. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text.",
+  "text": "سُوَافُ المالِ والعَامُ الجَدِيبُ",
+  "meaning": "لم يُضعفني هلاكُ المال ولا عامُ الجدب"
+ },
+ {
+  "id": "20a",
+  "start": 145.73,
+  "end": 151.73,
+  "seconds": 6.0,
+  "prompt": "Seated Arab men listen around a campfire at night, camera slowly pulls back to reveal the tents and starry sky. Cinematic live-action film, pre-Islamic Arabia, realistic natural motion, 35mm film, shallow depth of field, no text."
+ }
+]
