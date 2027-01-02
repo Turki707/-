@@ -12,3 +12,15 @@ python3 make_poem_video.py --poem poem.txt --bg photo.jpg --out poem.mp4 --audio
 - `--rate` / `--pitch` / `--gap`: سرعة الإلقاء ونبرة الصوت والوقفة بين الأبيات
 
 كل بيت يتسجّل بملف صوت لحاله، فنعرف مدته بالضبط، وعشان كذا الكتابة تطلع مع الصوت.
+
+# مقاطع وطنية (`national/`)
+
+```bash
+pip install edge-tts numpy
+cd national && python3 audio.py && node render.js aman   # أو manatiq أو salamatk
+```
+
+- `films.json`: الكلام والنصوص وترتيب المشاهد
+- `scenes.js`: رسم المشاهد، و`audio.py`: الصوت والموسيقى المولّدة، والناتج في `national/out/`
+- يحتاج Playwright مع Chromium و ffmpeg
+- الأصول: الحدود من amCharts geodata، والعلم من flag-icons (MIT)، والخطوط Reem Kufi و IBM Plex Sans Arabic (OFL)
