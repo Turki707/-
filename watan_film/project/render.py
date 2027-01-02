@@ -9,7 +9,7 @@ def src(i): return f'../assets/video/dvids/{i}.mp4' if isinstance(i,int) else f'
 def nfr(k): return round((SHOTS[k+1][0] if k+1<len(SHOTS) else DUR)*FPS)-round(SHOTS[k][0]*FPS)
 def tmap(sp,n):
     x=np.linspace(0,1,n); s=np.full(n,sp,float) if np.isscalar(sp) else np.interp(x,*zip(*sp)); return np.concatenate([[0],np.cumsum(s)[:-1]])/FPS
-DIS=None
+DIS=None; FLASHY=False
 def lerp(a,b,f):
     """إطار وسيط بالتدفق البصري بين إطارين حقيقيين متجاورين"""
     global DIS; f=float(f)
@@ -18,13 +18,14 @@ def lerp(a,b,f):
     if DIS is None: DIS=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
     s=(W//2,H//2); ga,gb=(cv2.cvtColor(cv2.resize(v,s,interpolation=cv2.INTER_AREA),cv2.COLOR_RGB2GRAY) for v in(a,b))
     fl=DIS.calc(ga,gb,None); bl=DIS.calc(gb,ga,None)
-    if np.abs(ga.astype(int)-gb).mean()>22: return a if f<.5 else b
+    df=np.abs(ga.astype(int)-gb)
+    if df.mean()>22 or np.percentile(df,99.5)>(70 if FLASHY else 400): return a if f<.5 else b
     fl=cv2.resize(fl,(W,H))*2; bl=cv2.resize(bl,(W,H))*2; X,Y=np.meshgrid(np.arange(W,dtype='f4'),np.arange(H,dtype='f4'))
     A=cv2.remap(a,X-fl[...,0]*f,Y-fl[...,1]*f,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT); Bb=cv2.remap(b,X-bl[...,0]*(1-f),Y-bl[...,1]*(1-f),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
     return cv2.addWeighted(A,1-f,Bb,f,0)
 # الأسلوب: (قوة المستويات، منحنى، تشبع، ظلال RGB، إضاءات RGB، تعريض، تظليل الأطراف)
 G=dict(night=(.45,.30,1.02,(-.012,.004,.018),(.03,.006,-.03),1.18,.30),sky=(.80,.42,1.10,(-.02,.004,.028),(.05,.015,-.05),.93,.42),
- day=(.80,.45,1.22,(-.015,.008,.018),(.04,.012,-.045),.88,.40),desert=(.85,.50,1.15,(-.018,.0,.018),(.065,.02,-.06),.90,.45),
+ day=(.80,.45,1.22,(-.015,.008,.018),(.04,.012,-.045),.88,.40),desert=(.80,.48,.88,(-.02,.004,.026),(.035,.012,-.03),.84,.45),
  steel=(.75,.50,.80,(-.02,.006,.03),(.035,.012,-.03),.84,.50),nv=(.55,.45,.72,(-.02,.006,.02),(.0,.01,-.01),.92,.35),
  warm=(.70,.38,1.12,(-.012,.006,.014),(.05,.015,-.045),.95,.45),hero=(.85,.42,1.18,(-.02,.004,.035),(.07,.02,-.06),.95,.40))
 yy,xx=np.mgrid[0:H,0:W].astype('f4'); R2=((xx/W-.5)**2*1.1+(yy/H-.5)**2*1.1)*2
@@ -38,7 +39,7 @@ def grade(im,g,lo,hi):
     return (np.clip(x,0,1)*255+.5).astype('u1')
 def enc(path,crf): return subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf',str(crf),'-threads','2',path],stdin=subprocess.PIPE)
 def shot(k):
-    t0,i,tin,sp,ca,cb,g,tr=SHOTS[k]; n=nfr(k)+(HANDLE if k+1<len(SHOTS) else 0); pre=HANDLE if k else 0
+    global FLASHY; t0,i,tin,sp,ca,cb,g,tr=SHOTS[k]; FLASHY=g=='desert'; n=nfr(k)+(HANDLE if k+1<len(SHOTS) else 0); pre=HANDLE if k else 0
     tm=tmap(sp,n); s0=sp if np.isscalar(sp) else sp[0][1]; tm=np.concatenate([(np.arange(-pre,0))*s0/FPS,tm]); tm=np.maximum(tm+tin,0)
     f=src(i); r=subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=avg_frame_rate','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip(); a,b=map(int,r.split('\n')[0].split('/')); fps=a/b
     st=max(tm[0]-.2,0); ln=tm[-1]-st+.5
@@ -87,6 +88,8 @@ def text(fr,t,T,cache={}):
     bl=(1-p)*7
     if bl>.4: m=cv2.GaussianBlur(m,(0,0),bl)
     gx=W+300-(W+600)*np.clip((d-.9)/1.6,0,1); gl=np.exp(-((np.arange(W)-gx)/130)**2).astype('f4')*.5
+    
+    if style!='title': x_d=(1-.58*op*np.clip((np.arange(H)/H-(pos-.30))/.26,0,1)**1.4).astype('f4'); fr=fr*x_d[:,None,None]
     c=np.clip(col*(1)+255*gl[None,:,None]*.35,0,255); x=fr.astype('f4')*(1-sh[...,None]); x=x*(1-m[...,None])+c*m[...,None]
     glow=cv2.resize(cv2.GaussianBlur(cv2.resize(m,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),9),(W,H)); x+=glow[...,None]*np.array([255,205,130],'f4')*(.16+.25*(1-p))
     return np.clip(x,0,255)
@@ -115,7 +118,7 @@ def compose(f0,f1,out,every=1):
         for s in SHAKE:
             q=t-s
             if 0<=q<.6: A=16*(1-q/.6)**2; M=np.float32([[1.03,0,-W*.015+A*np.sin(q*71)],[0,1.03,-H*.015+A*np.cos(q*59)]]); x=cv2.warpAffine(x,M,(W,H),borderMode=cv2.BORDER_REFLECT)
-        if t>=84: x*=1-.50*np.clip((t-84)/1.0,0,1)
+        if t>=84: x*=1-.62*np.clip((t-84)/1.0,0,1)
         for T in TEXTS: x=text(x,t,T)
         l=x.mean(2)/255; x=x+(noise[f%6]*(.35+.9*l*(1-l)*2))[...,None]
         x*=np.clip(t/1.6,0,1)*np.clip((DUR-t-.08)/1.3,0,1)
