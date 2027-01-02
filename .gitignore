@@ -3,3 +3,9 @@
 *.wav
 photo.*
 __pycache__/
+watan_film/project/build/
+watan_film/assets/
+watan_film/output/
+watan_film/archive_old_direction/terrain/
+watan_film/archive_old_direction/t/
+watan_film/archive_old_direction/*.jpg

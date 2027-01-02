@@ -1,0 +1,2 @@
+f=$1; n=$(basename $f .${f##*.}); d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); s=$(python3 -c "print(max(1,$d/40))")
+ffmpeg -v error -y -skip_frame nokey -i $f -vf "fps=1/$s:round=up,scale=384:216:force_original_aspect_ratio=decrease,pad=384:216,drawtext=text='%{pts\:hms}':fontsize=22:fontcolor=yellow:box=1:boxcolor=black@.6:x=4:y=4,tile=5x8" -frames:v 1 -q:v 4 build/sheets/$n.jpg
