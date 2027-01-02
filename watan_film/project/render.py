@@ -80,7 +80,7 @@ def text(fr,t,T,cache={}):
     if txt not in cache:
         m=layer(txt,size,style); h=m.shape[0]; full=np.zeros((H,W),'f4'); y=int(pos*H-h/2); full[y:y+h]=m; xs=np.where(m.any(0))[0]
         g=np.linspace(0,1,h)[:,None]; col=np.zeros((H,W,3),'f4'); top,bot=(np.array([255,236,190]),np.array([214,164,84])) if style=='title' else (np.array([255,252,244]),np.array([240,222,188]))
-        col[y:y+h]=(top*(1-g)+bot*g)[:,None,:]; shd=cv2.GaussianBlur(full,(0,0),26); cache[txt]=(full,col,shd/max(shd.max(),1e-3),xs[0],xs[-1],y,h)
+        col[y:y+h]=(top*(1-g)+bot*g)[:,None,:]; col[:y]=top; col[y+h:]=bot; shd=cv2.GaussianBlur(full,(0,0),26); cache[txt]=(full,col,shd/max(shd.max(),1e-3),xs[0],xs[-1],y,h)
     full,col,shd,x0,x1,y,h=cache[txt]; d=t-a; e=b-t; In=1.1 if style!='title' else 1.5; p=np.clip(d/In,0,1); p=1-(1-p)**3; out=np.clip(e/(.45 if style!='title' else .9),0,1); op=out*out*(3-2*out)
     # كشف من اليمين لليسار مع اقتراب بطيء ووميض ضوئي يمر على الحروف
     s=(1.06-.06*p if style!='title' else 1.10-.10*p)+.012*d; edge=x1+120-(x1-x0+360)*p; M=np.float32([[s,0,W/2*(1-s)],[0,s,(y+h/2)*(1-s)]])
